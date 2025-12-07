@@ -1,0 +1,14 @@
+{
+  "Z12345": {
+    "name": "Demo User",
+    "completed_steps": ["VPN Setup", "Teams Login"],
+    "total_steps": 5,
+    "progress": 40
+  },
+  "Z54321": {
+    "name": "Bhoomi Rathi",
+    "completed_steps": [],
+    "total_steps": 5,
+    "progress": 0
+  }
+}

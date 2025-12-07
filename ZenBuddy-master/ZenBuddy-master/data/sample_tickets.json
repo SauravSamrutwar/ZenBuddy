@@ -1,0 +1,17 @@
+[
+  {
+    "type": "IT",
+    "subject": "VPN Connection Issue",
+    "template": "Hi IT Team,\n\nI'm facing issues connecting to VPN using Cisco AnyConnect. Please assist.\n\nRegards,\n{Name}"
+  },
+  {
+    "type": "HR",
+    "subject": "Leave Balance Clarification",
+    "template": "Hi HR,\n\nCould you please confirm my current leave balance in MyZensar?\n\nRegards,\n{Name}"
+  },
+  {
+    "type": "Admin",
+    "subject": "Access Card Issue",
+    "template": "Hi Admin,\n\nMy access card is not working. Can you please help reset permissions?\n\nThanks,\n{Name}"
+  }
+]

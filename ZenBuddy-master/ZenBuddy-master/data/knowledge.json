@@ -1,0 +1,60 @@
+{
+  "topics": [
+    {
+      "title": "How do I log in to Teams?",
+      "keywords": ["teams", "login", "sign in", "microsoft teams"],
+      "answer": "To log in to Microsoft Teams, open the desktop or web app and sign in using your corporate email ID (e.g., firstname.lastname@zensar.com). If login fails, ensure VPN is connected and reset your password via the IT self-service portal."
+    },
+    {
+      "title": "How do I access my Zensar email?",
+      "keywords": ["email", "outlook", "mail"],
+      "answer": "You can access your corporate email via Outlook Web Access (https://outlook.office.com). Use your company credentials. If mailbox setup fails, raise a ticket to IT Support via ServiceDesk portal."
+    },
+    {
+      "title": "Who should I contact for HR queries?",
+      "keywords": ["hr", "payroll", "leave", "attendance"],
+      "answer": "For HR-related concerns like leave, payroll, or attendance, contact your HR partner mentioned in your welcome mail or raise a query via the HR Helpdesk portal."
+    },
+    {
+      "title": "Where can I find induction materials?",
+      "keywords": ["induction", "orientation", "training"],
+      "answer": "All induction and onboarding resources are available on the Zensar Learning Portal. ZenBuddy can help recall specific session links or topics anytime."
+    },
+    {
+      "title": "How do I connect to VPN?",
+      "keywords": ["vpn", "remote access", "connectivity"],
+      "answer": "Use the Cisco AnyConnect client pre-installed on your device. Enter vpn.zensar.com and connect with your employee ID credentials. For issues, raise an IT ServiceDesk ticket or use ZenBuddy to draft a support mail."
+    },
+    {
+      "title": "How do I mark attendance?",
+      "keywords": ["attendance", "mark in", "check in"],
+      "answer": "You can mark attendance daily using the MyZensar portal. Go to 'Attendance > Daily Entry'. For missing attendance, inform your HR partner."
+    }
+  ],
+  "flows": [
+    {
+      "id": 1,
+      "title": "First-Day Checklist",
+      "description": "Essential tasks to complete on Day 1.",
+      "steps": [
+        "Login to company laptop using credentials received via email.",
+        "Connect to VPN and access Microsoft Teams.",
+        "Set up corporate Outlook mailbox.",
+        "Complete compliance and induction e-learning courses.",
+        "Attend orientation session and HR meet."
+      ]
+    },
+    {
+      "id": 2,
+      "title": "First-Week Goals",
+      "description": "Ensure completion of these within Week 1.",
+      "steps": [
+        "Finish all onboarding courses on Zensar Learning Portal.",
+        "Check-in with your HR buddy or mentor.",
+        "Join your project team’s Teams channel.",
+        "Set up work calendar and explore MyZensar portal.",
+        "Update profile and emergency contact details."
+      ]
+    }
+  ]
+}

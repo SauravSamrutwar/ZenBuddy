@@ -1,0 +1,6 @@
+[
+  {"name": "Demo User", "email": "demo.user@zensar.com", "employee_id": "Z12345"},
+  {"name": "Bhoomi Rathi", "email": "bhoomi.rathi@zensar.com", "employee_id": "Z54321"},
+  {"name": "Saurav Samrutwar", "email": "saurav.samrutwar@zensar.com", "employee_id": "Z67890"},
+  {"name": "Vishal Vishwakarma", "email": "vishal.vishwakarma@zensar.com", "employee_id": "Z09876"}
+]
